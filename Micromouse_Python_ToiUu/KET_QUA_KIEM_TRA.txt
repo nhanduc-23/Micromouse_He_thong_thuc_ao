@@ -1,0 +1,53 @@
+KẾT QUẢ BỘ MAP NHIỀU NHÁNH — CPython 3.12.14
+6 phép kiểm tra hồi quy đạt; 7/7 chu trình tích hợp đạt.
+Mỗi map hoàn tất dò → quay về → căn tại xuất phát → lưu → chạy nhanh.
+Mỗi tuyến chạy nhanh dùng cạnh đã xác nhận mở và không xuyên tường mô phỏng.
+Cả 7 tuyến chạy nhanh có nhánh khác với lượt đi dò, giảm ít nhất 25% số bước.
+Các thời gian dưới đây là giây mô phỏng, dt = 0.01 s.
+Đây là số liệu của bộ seed mới, thay thế bảng số liệu map cũ trong gói này.
+
+Map 1 — seed 1000: PASS
+  Bước dò / bước nhanh: 38 / 16
+  Cạnh tuyến nhanh chưa từng đi trong lượt dò tới tâm: 8
+  Giây dò / về / nhanh: 36.03 / 16.74 / 15.22
+  Ngõ cụt / giao lộ bậc ≥3 / chu trình độc lập: 16 / 65 / 29
+
+Map 2 — seed 1005: PASS
+  Bước dò / bước nhanh: 44 / 20
+  Cạnh tuyến nhanh chưa từng đi trong lượt dò tới tâm: 8
+  Giây dò / về / nhanh: 38.99 / 18.46 / 16.80
+  Ngõ cụt / giao lộ bậc ≥3 / chu trình độc lập: 23 / 78 / 29
+
+Map 3 — seed 1007: PASS
+  Bước dò / bước nhanh: 56 / 18
+  Cạnh tuyến nhanh chưa từng đi trong lượt dò tới tâm: 13
+  Giây dò / về / nhanh: 54.16 / 17.46 / 16.34
+  Ngõ cụt / giao lộ bậc ≥3 / chu trình độc lập: 16 / 68 / 29
+
+Map 4 — seed 1017: PASS
+  Bước dò / bước nhanh: 60 / 22
+  Cạnh tuyến nhanh chưa từng đi trong lượt dò tới tâm: 17
+  Giây dò / về / nhanh: 58.95 / 21.07 / 19.40
+  Ngõ cụt / giao lộ bậc ≥3 / chu trình độc lập: 14 / 67 / 29
+
+Map 5 — seed 1013: PASS
+  Bước dò / bước nhanh: 60 / 18
+  Cạnh tuyến nhanh chưa từng đi trong lượt dò tới tâm: 10
+  Giây dò / về / nhanh: 54.58 / 36.78 / 19.79
+  Ngõ cụt / giao lộ bậc ≥3 / chu trình độc lập: 22 / 76 / 29
+
+Map 6 — seed 1012: PASS
+  Bước dò / bước nhanh: 70 / 22
+  Cạnh tuyến nhanh chưa từng đi trong lượt dò tới tâm: 8
+  Giây dò / về / nhanh: 71.55 / 21.24 / 18.93
+  Ngõ cụt / giao lộ bậc ≥3 / chu trình độc lập: 17 / 70 / 29
+
+Map 7 — seed 1022: PASS
+  Bước dò / bước nhanh: 42 / 26
+  Cạnh tuyến nhanh chưa từng đi trong lượt dò tới tâm: 21
+  Giây dò / về / nhanh: 39.40 / 34.50 / 24.50
+  Ngõ cụt / giao lộ bậc ≥3 / chu trình độc lập: 18 / 70 / 29
+
+Mỗi số liệu là một chu trình hoàn chỉnh/map trên bộ map được chọn phục vụ demo.
+Giao diện, điều khiển và thuật toán tìm đường dùng mã của ZIP đầu vào.
+Chưa thử bản Python trên phần cứng STM32 thực.
