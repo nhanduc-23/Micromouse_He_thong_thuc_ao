@@ -108,4 +108,4 @@ python kiem_tra.py --all
 ## Video minh chứng thực nghiệm
 
 Xem toàn bộ video đối chiếu hệ thống Thực–Ảo song song, xe chạy trên sa bàn thật và mô phỏng 3 pha tại:  
-[Thư mục Video thực nghiệm Micromouse (Google Drive)](https://drive.google.com/drive/folders/1MYhK3yVxcrgYSAfFZTWQyjiYDmf2rvY2?usp=drive_link)
+[Thư mục Video thực nghiệm Micromouse (Google Drive)]([https://drive.google.com/drive/folders/1MYhK3yVxcrgYSAfFZTWQyjiYDmf2rvY2?usp=drive_link](https://drive.google.com/drive/folders/1MYhK3yVxcrgYSAfFZTWQyjiYDmf2rvY2?usp=drive_link)
